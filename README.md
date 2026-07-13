@@ -7,7 +7,6 @@ This repository contains my work during the FlyRank
 Front-End AI Engineering Internship Program.
 
 ## Stack
-## Stack
 - HTML5, CSS3, JavaScript (ES6+)
 - React 18 (learning)
 - Node.js v24.18.0
