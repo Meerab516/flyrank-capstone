@@ -7,9 +7,10 @@ This repository contains my work during the FlyRank
 Front-End AI Engineering Internship Program.
 
 ## Stack
-- HTML, CSS, JavaScript
-- React (learning)
-- Node.js
+## Stack
+- HTML5, CSS3, JavaScript (ES6+)
+- React 18 (learning)
+- Node.js v24.18.0
 
 ## Intern
 - Name: Meerab Shahid
